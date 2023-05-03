@@ -1,0 +1,17 @@
+[
+  {
+    "theme": "Web2 ergonomics",
+    "idea": "Document a scrolling performance comparison across two open-source dashboards",
+    "tags": ["research", "web2", "notes"]
+  },
+  {
+    "theme": "Web3 onboarding",
+    "idea": "Storyboard a wallet-free faucet flow for proof-of-concept",
+    "tags": ["web3", "design", "experiment"]
+  },
+  {
+    "theme": "Study habit",
+    "idea": "Run a one-hour focus session using a timer followed by a written reflection",
+    "tags": ["self", "practice", "notes"]
+  }
+]
